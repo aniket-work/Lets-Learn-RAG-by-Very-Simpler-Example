@@ -1,0 +1,5 @@
+{
+  "name": "AI Document Analyst",
+  "description": "An intelligent web application that allows you to upload a document and ask questions about its content, powered by Gemini. It acts as a Retrieval-Augmented Generation (RAG) system to provide context-aware answers.",
+  "requestFramePermissions": []
+}
